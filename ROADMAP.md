@@ -443,6 +443,9 @@ auditoría es evidencia de desarrollo, no holdout independiente. ADR-032 y
 Phase 4C.3: `not_started`; ninguna interpretación se promueve a operativa ni
 se conecta a Feature Store, modelos, portfolio, riesgo o ejecución.
 
+El propietario registró una pausa experimental de NewsAgent v3, con las
+validaciones pendientes conservadas. Véase [el congelamiento documental](docs/news-agent-v3-experimental-freeze-v1.md).
+
 ## Phase 5 — Analyst + Earnings Agents
 
 **Objetivo:** incorporar cambios de consenso y análisis pre/post earnings.  
@@ -460,6 +463,10 @@ se conecta a Feature Store, modelos, portfolio, riesgo o ejecución.
 **Objetivo:** transformar forecasts en propuestas long-only y aplicar autoridad de riesgo.  
 **Entregables:** objetivo retorno/riesgo/costo, restricciones, estado de cartera y reglas completas de APPROVE/REDUCE/BLOCK.  
 **Finalización aproximada:** ninguna propuesta puede llegar a ejecución sin decisión de riesgo testeada.
+
+Se inició en paralelo un [incremento offline del Risk Manager](docs/phase7-risk-manager-offline-mvp-v1.md)
+con fixtures sintéticas y entradas independientes de NewsAgent. La fase
+permanece incompleta.
 
 ## Phase 8 — Paper trading
 

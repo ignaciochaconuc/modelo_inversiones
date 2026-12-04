@@ -216,7 +216,12 @@ Cada llamada puede registrar tokens, cache, costo estimado, latencia, estado, ag
 
 El optimizador futuro buscará maximizar retorno esperado menos penalizaciones por riesgo y costos de transacción, respetando Long + Cash, máximo de posiciones, peso por activo y ausencia de leverage. Actualmente solo existen modelos de entrada/salida y una interfaz.
 
-El Risk Manager es una autoridad separada que puede `APPROVE`, `REDUCE` o `BLOCK`. Las reglas previstas cubren tamaño y número de posiciones, exposición, drawdown, event risk, pérdida diaria, volatilidad y cash. La implementación actual aplica reglas básicas de long-only, número de posiciones, peso y exposición; las demás permanecen configuradas para desarrollo posterior.
+El Risk Manager es una autoridad separada que puede `APPROVE`, `REDUCE` o `BLOCK`.
+El evaluador básico conserva sus reglas de long-only, número de posiciones,
+peso y exposición. El [MVP offline opt-in](docs/phase7-risk-manager-offline-mvp-v1.md)
+agrega reconciliación y controles de suficiencia y vigencia, efectivo mínimo,
+drawdown, pérdida diaria, riesgo de evento y volatilidad cuando está configurada.
+Utiliza un contexto tipado para fixtures sintéticas, independiente de noticias.
 
 ## Backtesting, paper trading y ejecución
 
