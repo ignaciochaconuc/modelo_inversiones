@@ -329,3 +329,7 @@ Paper trading corresponde a Phase 8. La ejecución real supervisada y una eventu
 ## Auditoría
 
 Toda decisión futura debe poder reconstruirse mediante features usadas, versión del modelo, predicción, asignación propuesta, decisión de riesgo, acción final, outputs de agentes, fuentes y costo. `DecisionAuditRecord` y `AuditLogger` proporcionan el contrato y persistencia JSONL inicial.
+
+El [flujo sintético de Phase 7](docs/phase7-offline-allocation-audit-v1.md)
+registra en memoria las entradas, la propuesta, la evaluación de riesgo y sus
+fingerprints a nivel de cartera.

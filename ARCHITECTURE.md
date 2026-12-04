@@ -400,6 +400,11 @@ stub. No se ejecutó el smoke real ni se incorporan secrets al repositorio.
 
 `DecisionAuditRecord` captura el contexto suficiente para responder por qué se produjo una acción: features, modelo, predicción, propuesta, riesgo, resultado, agentes, fuentes y costo. La auditoría registra decisiones; no las altera.
 
+El [coordinador offline de cartera](docs/phase7-offline-allocation-audit-v1.md)
+compone los dos MVP desde fuera de sus módulos y devuelve evidencia en memoria
+a nivel de cartera. El coordinador delega las reglas económicas y la decisión
+de riesgo a sus respectivos componentes.
+
 ## Por qué los agentes no ejecutan
 
 Un agente LLM procesa texto potencialmente incompleto, conflictivo o malicioso y su salida es probabilística. Darle acceso directo a ejecución mezclaría evidencia con autoridad, impediría imponer límites deterministas y haría difícil reconstruir responsabilidades. Separar agentes, optimizador, Risk Manager y execution garantiza que:

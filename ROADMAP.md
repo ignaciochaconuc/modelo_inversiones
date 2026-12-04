@@ -470,7 +470,8 @@ permanece incompleta.
 
 El [MVP offline del Portfolio Optimizer](docs/phase7-portfolio-optimizer-offline-mvp-v1.md)
 genera propuestas reproducibles con forecasts sintéticos y límites explícitos.
-La integración propuesta → riesgo → auditoría queda pendiente.
+El [flujo integrado offline](docs/phase7-offline-allocation-audit-v1.md) vincula
+la propuesta, la decisión independiente de riesgo y la evidencia en memoria.
 
 ## Phase 8 — Paper trading
 
