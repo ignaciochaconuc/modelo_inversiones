@@ -468,6 +468,10 @@ Se inició en paralelo un [incremento offline del Risk Manager](docs/phase7-risk
 con fixtures sintéticas y entradas independientes de NewsAgent. La fase
 permanece incompleta.
 
+El [MVP offline del Portfolio Optimizer](docs/phase7-portfolio-optimizer-offline-mvp-v1.md)
+genera propuestas reproducibles con forecasts sintéticos y límites explícitos.
+La integración propuesta → riesgo → auditoría queda pendiente.
+
 ## Phase 8 — Paper trading
 
 **Objetivo:** operar el pipeline completo con dinero simulado.  

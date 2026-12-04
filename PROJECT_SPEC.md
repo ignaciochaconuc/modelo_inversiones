@@ -214,7 +214,7 @@ Cada llamada puede registrar tokens, cache, costo estimado, latencia, estado, ag
 
 ## Cartera y riesgo
 
-El optimizador futuro buscará maximizar retorno esperado menos penalizaciones por riesgo y costos de transacción, respetando Long + Cash, máximo de posiciones, peso por activo y ausencia de leverage. Actualmente solo existen modelos de entrada/salida y una interfaz.
+El optimizador futuro buscará maximizar retorno esperado menos penalizaciones por riesgo y costos de transacción, respetando Long + Cash, máximo de posiciones, peso por activo y ausencia de leverage. El [MVP offline](docs/phase7-portfolio-optimizer-offline-mvp-v1.md) maximiza el retorno de forecasts sintéticos con restricciones explícitas y entrega una propuesta cuya autorización corresponde a Risk Manager.
 
 El Risk Manager es una autoridad separada que puede `APPROVE`, `REDUCE` o `BLOCK`.
 El evaluador básico conserva sus reglas de long-only, número de posiciones,

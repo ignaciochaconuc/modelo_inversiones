@@ -57,7 +57,7 @@ La información se obtiene y transforma antes de predecir. Una predicción no es
 | `agents` | Contexto/respuesta común y agentes especializados | Contratos/stubs |
 | `llm` | Router, clientes, pricing, costos y cache | OpenAI Responses opt-in; otros clientes stub; presupuestos/telemetría explícitos |
 | `models` | Datasets temporales, preprocessing, métricas, selección, robustez y holdout one-shot | Funcional hasta Phase 3E.2; resultado final marginal registrado |
-| `portfolio` | Estado, forecasts, propuestas y optimizador | Contrato |
+| `portfolio` | Estado, forecasts, propuestas y optimizador | Contratos y [MVP offline](docs/phase7-portfolio-optimizer-offline-mvp-v1.md) |
 | `risk` | Límites y decisión independiente | Evaluador básico y [MVP offline opt-in](docs/phase7-risk-manager-offline-mvp-v1.md) |
 | `backtesting` | Motor temporal, métricas, benchmark y baselines sistemáticos | Funcional Phase 2B; validación real completa en el universo fijo actual |
 | `execution` | Órdenes, fills y paper executor | Contrato/stub |
